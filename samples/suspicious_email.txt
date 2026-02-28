@@ -1,0 +1,7 @@
+From: IT Support <security-update@micros0ft-security.com>
+Subject: Action required: account suspended
+
+Dear User,
+We detected unusual activity. Verify your account immediately.
+Click here: http://203.0.113.44/reset
+Please reply with your one-time code to restore access.
